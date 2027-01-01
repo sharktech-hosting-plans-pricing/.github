@@ -4,6 +4,8 @@ Two conditions apply before you spend anything: every payment is non-refundable,
 
 > **Quick pick:** For one site, one app or one database with DDoS protection, take the entry VPS (XS) on annual billing at **$47.70/year** and add RAM, CPU or disk later. If you need several VMs, private networks, a load balancer or API automation, move to Public Cloud at **$39.00/month base**. 👉 [See Sharktech's current VPS and cloud prices in the client portal](https://portal.sharktech.net/aff.php?aff=1626)
 
+<img width="2988" height="1480" alt="image" src="https://github.com/user-attachments/assets/23365898-8cbc-495a-91a1-471a55ee09bf" />
+
 ## Sharktech hosting plans and prices
 
 Prices below were checked on 31 December 2026 and are in USD. Sharktech sells four separate product lines, so they are listed on separate tables.
